@@ -31,7 +31,6 @@ pycountry
 pyflared
 pymongo
 wzgram
-warpcrypto
 python-magic
 pytz
 speedtest-cli
